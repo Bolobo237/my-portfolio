@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "MY PORTFOLIO",
+			"path": "."
+		},
+		{
+			"name": "IMAGES",
+			"path": "../IMAGES"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "MY PORTFOLIO"
+	}
+}
